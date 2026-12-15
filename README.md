@@ -158,11 +158,11 @@ Consulte `docs/CONFIGURACAO.md` para os detalhes e regras de preenchimento.
 python main.py
 ```
 
-O inicializador expande `main_source.py.gz` para `main_source.py` na primeira execução e inicia o terminal interativo e o servidor Flask na porta `5000`. Na primeira utilização de voz, o Faster-Whisper pode baixar o modelo configurado e levar algum tempo para inicializar.
+O inicializador concatena as três partes compactadas e restaura `main_source.py` na primeira execução e inicia o terminal interativo e o servidor Flask na porta `5000`. Na primeira utilização de voz, o Faster-Whisper pode baixar o modelo configurado e levar algum tempo para inicializar.
 
 ### Consultar ou editar o código-fonte
 
-O código-fonte completo está em `main_source.py.gz`. Para restaurar a versão legível:
+O código-fonte completo está em `main_source.part01`, `main_source.part02` e `main_source.part03`. Para restaurar a versão legível:
 
 ```powershell
 python restore_source.py
@@ -173,7 +173,7 @@ Edite `main_source.py`. Depois, atualize as três partes compactadas que ficam v
 ```powershell
 python -m py_compile main_source.py
 python pack_source.py
-git add main_source.py.gz main.py pack_source.py restore_source.py
+git add main_source.part01 main_source.part02 main_source.part03 main.py pack_source.py restore_source.py
 git commit -m "Atualiza o código da BIA"
 ```
 
