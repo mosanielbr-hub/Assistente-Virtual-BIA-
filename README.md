@@ -61,6 +61,8 @@ Usuário
 
 Os arquivos pessoais e de execução são ignorados pelo `.gitignore`. O repositório contém apenas modelos de configuração sem dados pessoais.
 
+Por privacidade, os contatos, apelidos, atalhos de sites e projetos particulares da instalação original foram removidos. A configuração começa vazia: cada pessoa precisa cadastrar seus próprios contatos, repositórios, URLs, chave Groq e token do dispositivo.
+
 ## Requisitos
 
 - Windows 10 ou Windows 11.
