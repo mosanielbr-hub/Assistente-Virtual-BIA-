@@ -1,0 +1,12 @@
+# Requisitos Windows do projeto BIA
+# Instale com: python -m pip install -r requirements.txt
+flask
+groq
+python-dotenv
+pyautogui
+pywinauto
+pywin32
+
+# Reconhecimento de fala local (no Windows; o ESP32 nao executa isto)
+numpy
+faster-whisper
