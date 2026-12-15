@@ -50,7 +50,7 @@ Usuário
 | Arquivo/componente | Responsabilidade |
 |---|---|
 | `main.py` | Inicializador: expande o código-fonte e inicia a aplicação. |
-| `main_source.py.gz` | Código-fonte completo da aplicação, compactado sem remover funcionalidades. |
+| `main_source.part01`, `main_source.part02`, `main_source.part03` | Três partes do código-fonte completo, compactadas para armazenamento. |
 | `restore_source.py` | Expande o código para `main_source.py`, para leitura ou edição. |
 | `pack_source.py` | Recompacta `main_source.py` depois de alterações. |
 | `requirements.txt` | Dependências Python do projeto. |
@@ -168,7 +168,7 @@ O código-fonte completo está em `main_source.py.gz`. Para restaurar a versão 
 python restore_source.py
 ```
 
-Edite `main_source.py`. Depois, atualize o arquivo compactado que fica versionado:
+Edite `main_source.py`. Depois, atualize as três partes compactadas que ficam versionadas:
 
 ```powershell
 python -m py_compile main_source.py
