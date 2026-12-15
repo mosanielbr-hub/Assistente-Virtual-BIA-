@@ -2,7 +2,7 @@
 
 ## O que ja existe
 
-O servidor Flask em main_source.py.gz disponibiliza:
+O servidor Flask em main_source.py disponibiliza:
 
 - GET /status
 - POST /comando
