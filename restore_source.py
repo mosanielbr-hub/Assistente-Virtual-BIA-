@@ -1,13 +1,14 @@
-"""Expande main_source.py.gz para main_source.py, para inspecao ou edicao."""
+"""Restaura main_source.py a partir das partes compactadas."""
 from pathlib import Path
 import gzip
 
 base = Path(__file__).resolve().parent
-compactado = base / "main_source.py.gz"
+partes = sorted(base.glob("main_source.part*"))
 fonte = base / "main_source.py"
 
-if not compactado.exists():
-    raise FileNotFoundError("main_source.py.gz nao encontrado.")
+if not partes:
+    raise FileNotFoundError("Partes main_source.part* nao encontradas.")
 
-fonte.write_bytes(gzip.decompress(compactado.read_bytes()))
+compactado = b"".join(parte.read_bytes() for parte in partes)
+fonte.write_bytes(gzip.decompress(compactado))
 print(f"Codigo-fonte restaurado em: {fonte}")
