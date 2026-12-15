@@ -2,7 +2,7 @@
 
 ## Implementacao publicada
 
-A versao publicada e a aplicacao Python para Windows que estava na pasta original. O codigo-fonte completo esta compactado em main_source.py.gz; main.py o expande e executa. O corpo da aplicacao preserva o modulo principal original.
+A versao publicada e a aplicacao Python para Windows que estava na pasta original. O codigo-fonte completo esta dividido em tres arquivos compactados: main_source.part01, main_source.part02 e main_source.part03. O inicializador main.py concatena as partes, restaura main_source.py e executa a aplicacao. O corpo da aplicacao preserva o modulo principal original.
 
 ## Fluxo textual
 
